@@ -77,16 +77,10 @@ Previously at **VENQ**, I built web and admin tools and integrated Notion and Ge
 ### GitHub Stats
 
 <p align="center">
-  <img width="49%" 
-    src="https://github-readme-stats.vercel.app/api?username=Swayam-code&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" 
-    alt="GitHub Stats" />
-  <img width="49%" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Swayam-code&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" 
-    alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Swayam-code&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Swayam-code&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" />
 </p>
 
 <p align="center">
-  <img width="70%" 
-    src="https://streak-stats.demolab.com?user=Swayam-code&theme=tokyonight&hide_border=true" 
-    alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Swayam-code&theme=tokyonight&hide_border=true" />
 </p>
